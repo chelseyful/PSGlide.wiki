@@ -1,6 +1,6 @@
 # Class reference
-* [GlideFactory](https://github.com/chelseyful/PSGlide/wiki/GlideRecord#glidefactory-class)  
-  *  [newGlideRecord](https://github.com/chelseyful/PSGlide/wiki/GlideRecord#newgliderecordtablename--gliderecord)
+* [GlideFactory](https://github.com/chelseyful/PSGlide/wiki/GlideFactory#glidefactory-class)  
+  *  [newGlideRecord](https://github.com/chelseyful/PSGlide/wiki/GlideFactory#newgliderecordtablename--gliderecord)
 * GlideRecord
 
 # Cmdlets
